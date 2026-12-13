@@ -1,0 +1,133 @@
+{
+  "full": "gammatone-8 + gammatone-on-8 + word + phoneme + lstm-m4-s000-c6a9d15b08449-current-word-magnitude + lstm-m4-s000-c6a9d15b08449-current-word-change",
+  "baseline": "gammatone-8 + gammatone-on-8 + word + phoneme",
+  "n_vertices": 3801,
+  "r_full_mean": 0.04269160013267032,
+  "r_baseline_mean": 0.03835448578729183,
+  "delta_r": {
+    "mean": 0.004337114345378496,
+    "median": 0.003750682437006457,
+    "min": -0.005107830251265556,
+    "max": 0.024985722106381572,
+    "p95": 0.011590126761829592,
+    "n_positive": 3225,
+    "n_negative": 575,
+    "n_zero": 1
+  },
+  "delta_proportion_explained": {
+    "mean": 0.0005143560798952257,
+    "median": 0.00019069032945928654,
+    "min": -0.0001783055258399724,
+    "max": 0.00662259942254495,
+    "p95": 0.002249739326861677,
+    "n_positive": 3121,
+    "n_negative": 679,
+    "n_zero": 1
+  },
+  "top10pct_baseline_vertices": {
+    "n": 381,
+    "delta_r": {
+      "mean": 0.008542755188508397,
+      "median": 0.008130100810057203,
+      "min": 0.0021109894279333213,
+      "max": 0.024985722106381572,
+      "p95": 0.01607521430642872,
+      "n_positive": 381,
+      "n_negative": 0,
+      "n_zero": 0
+    },
+    "delta_proportion_explained": {
+      "mean": 0.0022835318468861785,
+      "median": 0.0020840808821110945,
+      "min": 0.0003587882282533039,
+      "max": 0.00662259942254495,
+      "p95": 0.0044146540034656345,
+      "n_positive": 381,
+      "n_negative": 0,
+      "n_zero": 0
+    },
+    "relative_increase_proportion_explained": 0.13289920553681606
+  },
+  "by_hemisphere": {
+    "lh": {
+      "delta_r_mean": 0.004476560369170671,
+      "delta_proportion_explained_mean": 0.00042827542028474927
+    },
+    "rh": {
+      "delta_r_mean": 0.0041997800368291285,
+      "delta_proportion_explained_mean": 0.0005991331681591207
+    }
+  },
+  "top_vertices_delta_proportion_explained": [
+    {
+      "hemisphere": "lh",
+      "vertex": 403,
+      "delta_proportion_explained": 0.00662259942254495,
+      "delta_r": 0.021665916962155835,
+      "r_full": 0.15947379384035204
+    },
+    {
+      "hemisphere": "lh",
+      "vertex": 397,
+      "delta_proportion_explained": 0.0065038658160978535,
+      "delta_r": 0.024985722106381572,
+      "r_full": 0.14044194389035217
+    },
+    {
+      "hemisphere": "lh",
+      "vertex": 913,
+      "delta_proportion_explained": 0.005938699726137919,
+      "delta_r": 0.01843822376247961,
+      "r_full": 0.16818796452549947
+    },
+    {
+      "hemisphere": "rh",
+      "vertex": 2416,
+      "delta_proportion_explained": 0.005547942999341582,
+      "delta_r": 0.013322172485097677,
+      "r_full": 0.21497446858872712
+    },
+    {
+      "hemisphere": "lh",
+      "vertex": 751,
+      "delta_proportion_explained": 0.005409765179984816,
+      "delta_r": 0.01861952608835102,
+      "r_full": 0.15155232151359788
+    },
+    {
+      "hemisphere": "rh",
+      "vertex": 591,
+      "delta_proportion_explained": 0.005158174692821094,
+      "delta_r": 0.011790910930227716,
+      "r_full": 0.22472152267925047
+    },
+    {
+      "hemisphere": "lh",
+      "vertex": 1476,
+      "delta_proportion_explained": 0.005137625432281134,
+      "delta_r": 0.023774150697505464,
+      "r_full": 0.11692128054885002
+    },
+    {
+      "hemisphere": "rh",
+      "vertex": 1309,
+      "delta_proportion_explained": 0.0050982346313095395,
+      "delta_r": 0.013200701396297532,
+      "r_full": 0.19939929795514189
+    },
+    {
+      "hemisphere": "rh",
+      "vertex": 593,
+      "delta_proportion_explained": 0.005098056891543745,
+      "delta_r": 0.014088249895862826,
+      "r_full": 0.18818878766482586
+    },
+    {
+      "hemisphere": "lh",
+      "vertex": 1555,
+      "delta_proportion_explained": 0.00499656382725211,
+      "delta_r": 0.01992729402309336,
+      "r_full": 0.1334442033271835
+    }
+  ]
+}

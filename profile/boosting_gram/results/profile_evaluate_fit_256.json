@@ -1,0 +1,47 @@
+{
+  "n_targets": 256,
+  "n_times": 140756,
+  "n_coefficients": 500,
+  "evaluate_fit_seconds": 48.45130649999919,
+  "evaluate_fit_by_metrics_seconds": {
+    "prediction only": 34.31471160000365,
+    "r": 34.9331652999972,
+    "r_rank": 46.97619150000537,
+    "l1_residual + l2_residual + l1_total + l2_total": 34.407232500001555
+  },
+  "vectorized_design_seconds": 1.2686235000001034,
+  "vectorized": {
+    "without rank": {
+      "seconds": 0.9785473000010825,
+      "breakdown": {
+        "average_h": 0.003278899996075779,
+        "predict": 0.17638820000138367,
+        "metrics": 0.7529206999970484,
+        "rank": 1.2000018614344299e-06
+      }
+    },
+    "with rank": {
+      "seconds": 14.030637299998489,
+      "breakdown": {
+        "average_h": 0.0026328000021749176,
+        "predict": 0.16685100000177044,
+        "metrics": 0.7567987999937031,
+        "rank": 13.053283500004909
+      }
+    },
+    "with rank, 32 threads": {
+      "seconds": 2.741238299997349,
+      "breakdown": {
+        "average_h": 0.00232759999926202,
+        "predict": 0.18652400000428315,
+        "metrics": 0.7745876999979373,
+        "rank": 1.729606100001547
+      }
+    }
+  },
+  "max_abs_difference": {
+    "r": 4.631711680858075e-16,
+    "r_rank": 3.469446951953614e-18,
+    "proportion_explained": 4.440892098500626e-16
+  }
+}

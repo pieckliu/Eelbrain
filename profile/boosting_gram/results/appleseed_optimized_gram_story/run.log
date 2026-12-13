@@ -1,0 +1,2335 @@
+INFO    :  *** Appleseed initialized with root C:\code\0dataset\ds007870 on 2026-12-12 13:55:36 ***
+sub-01: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(3), np.int32(9), np.int32(10)]
+=== sub-01 baseline (13:55:36) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.6 s)
+split 2/12 done (13.2 s)
+split 3/12 done (19.8 s)
+split 4/12 done (26.4 s)
+split 5/12 done (33.0 s)
+split 6/12 done (39.6 s)
+split 7/12 done (46.1 s)
+split 8/12 done (52.6 s)
+split 9/12 done (59.1 s)
+split 10/12 done (65.7 s)
+split 11/12 done (72.4 s)
+split 12/12 done (79.1 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 22.550085000009858, 'original_seconds_per_target': 5.6375212500024645, 'original_extrapolated_all_targets_hours': 5.952282853127602, 'max_abs_weight_difference': 1.734723475976807e-18, 'identical_runs': '47/48', 'failed_agreement': True}
+{
+  "participant": "sub-01",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 8.924131799998577,
+    "preparation": 4.953196899994509,
+    "numba_warmup_excluded": 0.470830999998725,
+    "optimized_total": 79.05385430000024,
+    "optimized_design": 18.3040729000204,
+    "optimized_gram": 2.1901512000040384,
+    "optimized_cross_product": 39.34711679982138,
+    "optimized_boosting_loop": 18.93463420009357,
+    "evaluation": 39.966322100008256
+  },
+  "n_failed_runs": 324,
+  "r": {
+    "mean": 0.03835448578729183,
+    "median": 0.025343272736779898,
+    "max": 0.21868051104165662,
+    "p95": 0.11750029009214877
+  },
+  "proportion_explained": {
+    "mean": 0.002820633649441862,
+    "max": 0.04762272650552257
+  },
+  "peak_ram_gb": 9.208023071289062
+}
+=== sub-01 m4-phone (13:58:13) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.1 s)
+split 2/12 done (14.2 s)
+split 3/12 done (21.4 s)
+split 4/12 done (28.6 s)
+split 5/12 done (35.6 s)
+split 6/12 done (42.8 s)
+split 7/12 done (50.0 s)
+split 8/12 done (57.1 s)
+split 9/12 done (64.3 s)
+split 10/12 done (71.3 s)
+split 11/12 done (78.4 s)
+split 12/12 done (85.5 s)
+{
+  "participant": "sub-01",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.840131400007522,
+    "preparation": 4.864152299996931,
+    "numba_warmup_excluded": 3.960001049563289e-05,
+    "optimized_total": 85.53035809998983,
+    "optimized_design": 21.14973409997765,
+    "optimized_gram": 2.5474980999861145,
+    "optimized_cross_product": 40.893886799924076,
+    "optimized_boosting_loop": 20.64015089998429,
+    "evaluation": 40.17265970000881
+  },
+  "n_failed_runs": 215,
+  "r": {
+    "mean": 0.039377094587426255,
+    "median": 0.026298837257957588,
+    "max": 0.22310150477402205,
+    "p95": 0.12017257228692986
+  },
+  "proportion_explained": {
+    "mean": 0.002966794446411477,
+    "max": 0.04959487961968467
+  },
+  "peak_ram_gb": 9.25064468383789
+}
+=== sub-01 m4-current-word (14:00:34) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.4 s)
+split 2/12 done (14.7 s)
+split 3/12 done (21.9 s)
+split 4/12 done (29.1 s)
+split 5/12 done (36.3 s)
+split 6/12 done (43.5 s)
+split 7/12 done (50.7 s)
+split 8/12 done (58.0 s)
+split 9/12 done (65.1 s)
+split 10/12 done (72.3 s)
+split 11/12 done (79.6 s)
+split 12/12 done (86.7 s)
+{
+  "participant": "sub-01",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 9.247252599991043,
+    "preparation": 4.834073300007731,
+    "numba_warmup_excluded": 3.279998782090843e-05,
+    "optimized_total": 86.740283799998,
+    "optimized_design": 21.43137029997888,
+    "optimized_gram": 2.5759397000219906,
+    "optimized_cross_product": 41.26146660017548,
+    "optimized_boosting_loop": 21.160766999964835,
+    "evaluation": 40.51369369999156
+  },
+  "n_failed_runs": 161,
+  "r": {
+    "mean": 0.042691600132670336,
+    "median": 0.02931864929552576,
+    "max": 0.22684494419266735,
+    "p95": 0.12683820832551643
+  },
+  "proportion_explained": {
+    "mean": 0.0033349897293370877,
+    "max": 0.05127361609606962
+  },
+  "peak_ram_gb": 9.257312774658203
+}
+=== sub-01 m4-next-word (14:02:56) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.2 s)
+split 2/12 done (14.4 s)
+split 3/12 done (21.7 s)
+split 4/12 done (28.9 s)
+split 5/12 done (36.0 s)
+split 6/12 done (43.1 s)
+split 7/12 done (50.2 s)
+split 8/12 done (57.5 s)
+split 9/12 done (64.6 s)
+split 10/12 done (71.8 s)
+split 11/12 done (79.0 s)
+split 12/12 done (86.2 s)
+{
+  "participant": "sub-01",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.914116899992223,
+    "preparation": 4.5910730000032345,
+    "numba_warmup_excluded": 3.54999938281253e-05,
+    "optimized_total": 86.22418130000005,
+    "optimized_design": 21.33858669998881,
+    "optimized_gram": 2.545920999997179,
+    "optimized_cross_product": 41.08101740003622,
+    "optimized_boosting_loop": 20.95117139998183,
+    "evaluation": 40.567627300013555
+  },
+  "n_failed_runs": 180,
+  "r": {
+    "mean": 0.038471047211556496,
+    "median": 0.025384310461609536,
+    "max": 0.22059553906125318,
+    "p95": 0.11879980868413763
+  },
+  "proportion_explained": {
+    "mean": 0.00284651114195819,
+    "max": 0.04845298673173193
+  },
+  "peak_ram_gb": 9.257312774658203
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-02\meg\sub-02_task-Appleseed_channels.tsv.
+sub-02: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(2), np.int32(3), np.int32(4), np.int32(5), np.int32(7), np.int32(8)]
+=== sub-02 baseline (14:05:19) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-02\meg\sub-02_task-Appleseed_meg.fif
+INFO    :  Raw tsss: annotating 1 segment as BAD_flat (0.2 s)
+INFO    :  Raw tsss: Scanning for bad channels in 696 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 099', 'MEG 118', 'MEG 135']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 91.4 mm
+INFO    :  Raw tsss: Using origin -3.1, 10.4, 47.5 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 127', 'MEG 141']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 099', 'MEG 118', 'MEG 127', 'MEG 135', 'MEG 141']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-02\meg\sub-02_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-02\meg\sub-02_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-02\meg\sub-02_task-Tone_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200226\meg\sub-emptyroom_ses-20200226_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 099', 'MEG 118', 'MEG 135']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 91.4 mm
+INFO    :  Raw tsss: Using origin -3.1, 10.4, 47.5 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200226\meg\sub-emptyroom_ses-20200226_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200226\meg\sub-emptyroom_ses-20200226_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "02", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+Traceback (most recent call last):
+  File "C:\code\Eelbrain\profile\boosting_gram\appleseed_optimized_gram.py", line 438, in <module>
+    main()
+    ~~~~^^
+  File "C:\code\Eelbrain\profile\boosting_gram\appleseed_optimized_gram.py", line 432, in main
+    summary = run(experiment, subject, out, args.targets, check_targets, args.chunk_size, args.epoch, model_name)
+  File "C:\code\Eelbrain\profile\boosting_gram\appleseed_optimized_gram.py", line 237, in run
+    job = load_job(experiment, subject, model, epoch)
+  File "C:\code\Eelbrain\profile\boosting_gram\appleseed_optimized_gram.py", line 189, in load_job
+    return experiment.load_trf_job(model, TSTART, TSTOP, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\pipeline.py", line 1521, in load_trf_job
+    return self._trf_job_spec(x, tstart, tstop, estimator=estimator, data=data, samplingrate=samplingrate, filter_x=filter_x, **state).make_job()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\job.py", line 185, in make_job
+    job = ctx.node.make_job(ctx)
+  File "C:\code\Eelbrain\eelbrain\_experiment\trf\nodes.py", line 440, in make_job
+    ds = ctx.load('response')
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2112, in load
+    return self._load(name, state, options, view=view, controls=controls)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2157, in _load
+    return child.load(view=child_view)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2112, in load
+    return self._load(name, state, options, view=view, controls=controls)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2170, in _load
+    artifact = self.load_artifact()
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2013, in load_artifact
+    artifact = derivative.build(self)
+  File "C:\code\Eelbrain\eelbrain\_experiment\source\nodes.py", line 703, in build
+    projection = _prepare_source_projection(ctx, ctx.options['morph'], solution)
+  File "C:\code\Eelbrain\eelbrain\_experiment\source\nodes.py", line 549, in _prepare_source_projection
+    ctx.ensure('annot')
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2216, in ensure
+    self._ensure(name, state, options, controls=controls)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2228, in _ensure
+    child._ensure()
+    ~~~~~~~~~~~~~^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2236, in _ensure
+    self.load_artifact()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\code\Eelbrain\eelbrain\_experiment\derivative_cache\base.py", line 2013, in load_artifact
+    artifact = derivative.build(self)
+  File "C:\code\Eelbrain\eelbrain\_experiment\parc\nodes.py", line 113, in build
+    ensure_mri(ctx.state['mrisubject'], ctx.root / MRI_SDIR, ctx.registry.log)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\code\Eelbrain\eelbrain\_mne.py", line 104, in ensure_mri
+    raise FileExistsError(f"Cannot create {subject} by scaling {source_subject}: {mri_dir} has no surfaces but is not empty ({', '.join(extra)}); remove everything except the cfg file to re-create the scaled MRI")
+FileExistsError: Cannot create sub-02 by scaling fsaverage: C:\code\0dataset\ds007870\derivatives\freesurfer\sub-02 has no surfaces but is not empty (MRI_scaling_parameters.cfg); remove everything except the cfg file to re-create the scaled MRI
+ERROR conda.cli.main_run:execute(127): `conda run python appleseed_optimized_gram.py C:/code/0dataset/ds007870 --speech-models C:/code/speech-models --benchmark C:/code/ramsay-eelbrain --check-targets 4 --accept-dataset-ica` failed. (See above for error)
+INFO    :  *** Appleseed initialized with root C:\code\0dataset\ds007870 on 2026-12-12 14:16:12 ***
+sub-01: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(3), np.int32(9), np.int32(10)]
+sub-01 baseline: done, skipping
+sub-01 m4-phone: done, skipping
+sub-01 m4-current-word: done, skipping
+sub-01 m4-next-word: done, skipping
+sub-02: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(2), np.int32(3), np.int32(4), np.int32(5), np.int32(7), np.int32(8)]
+=== sub-02 baseline (14:16:13) ===
+INFO    :  Scaling fsaverage by 0.9306058521460948 to create sub-02...
+INFO    :  Scaling ico-4 source space for sub-02...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.5 s)
+split 2/12 done (13.0 s)
+split 3/12 done (19.4 s)
+split 4/12 done (25.8 s)
+split 5/12 done (32.3 s)
+split 6/12 done (38.7 s)
+split 7/12 done (45.1 s)
+split 8/12 done (51.5 s)
+split 9/12 done (57.8 s)
+split 10/12 done (64.3 s)
+split 11/12 done (70.6 s)
+split 12/12 done (77.0 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 20.738873099995544, 'original_seconds_per_target': 5.184718274998886, 'original_extrapolated_all_targets_hours': 5.4741983786863235, 'max_abs_weight_difference': 0.0, 'identical_runs': '48/48', 'failed_agreement': True}
+{
+  "participant": "sub-02",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 113.73000780001166,
+    "preparation": 4.6692532999877585,
+    "numba_warmup_excluded": 0.042182699995464645,
+    "optimized_total": 77.02753710000252,
+    "optimized_design": 18.682820800037007,
+    "optimized_gram": 2.183764199959114,
+    "optimized_cross_product": 40.21530729999358,
+    "optimized_boosting_loop": 15.66944319997856,
+    "evaluation": 39.93561939999927
+  },
+  "n_failed_runs": 5028,
+  "r": {
+    "mean": 0.025226423103750777,
+    "median": 0.013950031954416974,
+    "max": 0.22859523480396882,
+    "p95": 0.10010668387203561
+  },
+  "proportion_explained": {
+    "mean": 0.0017694831610902946,
+    "max": 0.05197119568736375
+  },
+  "peak_ram_gb": 9.524822235107422
+}
+=== sub-02 m4-phone (14:20:30) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.1 s)
+split 2/12 done (14.0 s)
+split 3/12 done (20.7 s)
+split 4/12 done (27.5 s)
+split 5/12 done (34.5 s)
+split 6/12 done (41.3 s)
+split 7/12 done (48.2 s)
+split 8/12 done (55.1 s)
+split 9/12 done (61.9 s)
+split 10/12 done (68.7 s)
+split 11/12 done (75.6 s)
+split 12/12 done (82.3 s)
+{
+  "participant": "sub-02",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.223794500008808,
+    "preparation": 4.555819899993367,
+    "numba_warmup_excluded": 3.329999162815511e-05,
+    "optimized_total": 82.26090470000054,
+    "optimized_design": 21.421509799998603,
+    "optimized_gram": 2.626325299963355,
+    "optimized_cross_product": 40.930756600166205,
+    "optimized_boosting_loop": 16.99376279997523,
+    "evaluation": 40.21217520000937
+  },
+  "n_failed_runs": 4329,
+  "r": {
+    "mean": 0.025844725593258257,
+    "median": 0.014428772781239765,
+    "max": 0.2324902877577535,
+    "p95": 0.10241572826318512
+  },
+  "proportion_explained": {
+    "mean": 0.0018455632234303878,
+    "max": 0.053872432992146946
+  },
+  "peak_ram_gb": 9.526336669921875
+}
+=== sub-02 m4-current-word (14:22:47) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.0 s)
+split 2/12 done (13.8 s)
+split 3/12 done (20.7 s)
+split 4/12 done (27.6 s)
+split 5/12 done (34.5 s)
+split 6/12 done (41.3 s)
+split 7/12 done (48.1 s)
+split 8/12 done (55.1 s)
+split 9/12 done (61.9 s)
+split 10/12 done (68.6 s)
+split 11/12 done (75.5 s)
+split 12/12 done (82.3 s)
+{
+  "participant": "sub-02",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 9.037915900000371,
+    "preparation": 4.432969300003606,
+    "numba_warmup_excluded": 3.340000694151968e-05,
+    "optimized_total": 82.29864619999717,
+    "optimized_design": 21.170699999987846,
+    "optimized_gram": 2.6552704999776324,
+    "optimized_cross_product": 41.170763900256134,
+    "optimized_boosting_loop": 17.033640400026343,
+    "evaluation": 40.254787199999555
+  },
+  "n_failed_runs": 4622,
+  "r": {
+    "mean": 0.026653096854829746,
+    "median": 0.014830645824787528,
+    "max": 0.23763642228598061,
+    "p95": 0.10464937463205687
+  },
+  "proportion_explained": {
+    "mean": 0.001953831663472945,
+    "max": 0.05623853096327269
+  },
+  "peak_ram_gb": 9.526336669921875
+}
+=== sub-02 m4-next-word (14:25:03) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.0 s)
+split 2/12 done (13.9 s)
+split 3/12 done (20.7 s)
+split 4/12 done (27.6 s)
+split 5/12 done (34.5 s)
+split 6/12 done (41.4 s)
+split 7/12 done (48.3 s)
+split 8/12 done (55.2 s)
+split 9/12 done (62.1 s)
+split 10/12 done (68.9 s)
+split 11/12 done (75.8 s)
+split 12/12 done (82.6 s)
+{
+  "participant": "sub-02",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.090944600000512,
+    "preparation": 4.750850800002809,
+    "numba_warmup_excluded": 2.720000338740647e-05,
+    "optimized_total": 82.57914990000427,
+    "optimized_design": 21.479226600014954,
+    "optimized_gram": 2.6513951999804704,
+    "optimized_cross_product": 41.01553589994728,
+    "optimized_boosting_loop": 17.163617500205874,
+    "evaluation": 40.154685799992876
+  },
+  "n_failed_runs": 4670,
+  "r": {
+    "mean": 0.025387579848745047,
+    "median": 0.014175327899967564,
+    "max": 0.23026361274489307,
+    "p95": 0.10101432183656721
+  },
+  "proportion_explained": {
+    "mean": 0.0017858473038275579,
+    "max": 0.052655816694445634
+  },
+  "peak_ram_gb": 9.526336669921875
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-03\meg\sub-03_task-Appleseed_channels.tsv.
+sub-03: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(3), np.int32(5), np.int32(6)]
+=== sub-03 baseline (14:27:21) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-03\meg\sub-03_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 689 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 030', 'MEG 056', 'MEG 062', 'MEG 067', 'MEG 099']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 96.4 mm
+INFO    :  Raw tsss: Using origin -1.1, 4.1, 48.8 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-03\meg\sub-03_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-03\meg\sub-03_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-03\meg\sub-03_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 030', 'MEG 056', 'MEG 062', 'MEG 067', 'MEG 099']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 96.4 mm
+INFO    :  Raw tsss: Using origin -1.1, 4.1, 48.8 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "03", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.9799964749355776 to create sub-03...
+INFO    :  Scaling ico-4 source space for sub-03...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.7 s)
+split 2/12 done (13.4 s)
+split 3/12 done (20.0 s)
+split 4/12 done (26.5 s)
+split 5/12 done (33.1 s)
+split 6/12 done (39.6 s)
+split 7/12 done (46.2 s)
+split 8/12 done (52.9 s)
+split 9/12 done (59.4 s)
+split 10/12 done (66.0 s)
+split 11/12 done (72.7 s)
+split 12/12 done (79.3 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 19.73350049999135, 'original_seconds_per_target': 4.933375124997838, 'original_extrapolated_all_targets_hours': 5.208821902810217, 'max_abs_weight_difference': 1.734723475976807e-18, 'identical_runs': '47/48', 'failed_agreement': True}
+{
+  "participant": "sub-03",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 752.6313589999918,
+    "preparation": 4.536261800007196,
+    "numba_warmup_excluded": 2.920000406447798e-05,
+    "optimized_total": 79.30656899999303,
+    "optimized_design": 18.581426499964437,
+    "optimized_gram": 2.2322060000296915,
+    "optimized_cross_product": 40.08988320022763,
+    "optimized_boosting_loop": 18.126330899991444,
+    "evaluation": 39.63027159999183
+  },
+  "n_failed_runs": 507,
+  "r": {
+    "mean": 0.03533278677629277,
+    "median": 0.024689270526769582,
+    "max": 0.20958002670116666,
+    "p95": 0.1042369671105522
+  },
+  "proportion_explained": {
+    "mean": 0.002288007349691428,
+    "max": 0.043743705371890984
+  },
+  "peak_ram_gb": 17.212200164794922
+}
+=== sub-03 m4-phone (14:42:17) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.2 s)
+split 2/12 done (14.4 s)
+split 3/12 done (21.6 s)
+split 4/12 done (28.6 s)
+split 5/12 done (35.7 s)
+split 6/12 done (42.7 s)
+split 7/12 done (49.6 s)
+split 8/12 done (56.9 s)
+split 9/12 done (63.9 s)
+split 10/12 done (71.0 s)
+split 11/12 done (78.2 s)
+split 12/12 done (85.3 s)
+{
+  "participant": "sub-03",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 8.915585499998997,
+    "preparation": 4.780267299996922,
+    "numba_warmup_excluded": 2.5999994250014424e-05,
+    "optimized_total": 85.26826909999363,
+    "optimized_design": 21.498973799985833,
+    "optimized_gram": 2.5994828000257257,
+    "optimized_cross_product": 40.79574889993819,
+    "optimized_boosting_loop": 20.074723099853145,
+    "evaluation": 40.20501530000183
+  },
+  "n_failed_runs": 367,
+  "r": {
+    "mean": 0.036219713369997825,
+    "median": 0.025157823446575054,
+    "max": 0.21055963432450447,
+    "p95": 0.1065263606059411
+  },
+  "proportion_explained": {
+    "mean": 0.0023728769127006138,
+    "max": 0.04415045989862032
+  },
+  "peak_ram_gb": 17.212200164794922
+}
+=== sub-03 m4-current-word (14:44:37) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.3 s)
+split 2/12 done (14.5 s)
+split 3/12 done (21.7 s)
+split 4/12 done (28.8 s)
+split 5/12 done (35.8 s)
+split 6/12 done (43.0 s)
+split 7/12 done (50.1 s)
+split 8/12 done (57.3 s)
+split 9/12 done (64.3 s)
+split 10/12 done (71.4 s)
+split 11/12 done (78.6 s)
+split 12/12 done (85.8 s)
+{
+  "participant": "sub-03",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 9.009849099995336,
+    "preparation": 4.665443400008371,
+    "numba_warmup_excluded": 2.6600013370625675e-05,
+    "optimized_total": 85.77295949999825,
+    "optimized_design": 21.598078100010753,
+    "optimized_gram": 2.5378703999886056,
+    "optimized_cross_product": 41.04189980014053,
+    "optimized_boosting_loop": 20.293083500000648,
+    "evaluation": 39.9755773999932
+  },
+  "n_failed_runs": 283,
+  "r": {
+    "mean": 0.03930630262555758,
+    "median": 0.02750889704766255,
+    "max": 0.22647198128068385,
+    "p95": 0.11432227335221293
+  },
+  "proportion_explained": {
+    "mean": 0.0027647355178828585,
+    "max": 0.05112628539703612
+  },
+  "peak_ram_gb": 17.212200164794922
+}
+=== sub-03 m4-next-word (14:46:57) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.3 s)
+split 2/12 done (14.5 s)
+split 3/12 done (21.6 s)
+split 4/12 done (28.6 s)
+split 5/12 done (35.8 s)
+split 6/12 done (42.9 s)
+split 7/12 done (50.0 s)
+split 8/12 done (57.1 s)
+split 9/12 done (64.3 s)
+split 10/12 done (71.4 s)
+split 11/12 done (78.7 s)
+split 12/12 done (85.9 s)
+{
+  "participant": "sub-03",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.01244749999023,
+    "preparation": 4.544426200009184,
+    "numba_warmup_excluded": 2.6699999580159783e-05,
+    "optimized_total": 85.89170130000275,
+    "optimized_design": 21.633204600017052,
+    "optimized_gram": 2.5445066999673145,
+    "optimized_cross_product": 41.148778400034644,
+    "optimized_boosting_loop": 20.26258300000336,
+    "evaluation": 40.15368010000384
+  },
+  "n_failed_runs": 282,
+  "r": {
+    "mean": 0.03564132093999179,
+    "median": 0.02462666149208726,
+    "max": 0.2101728216086001,
+    "p95": 0.10487681445565832
+  },
+  "proportion_explained": {
+    "mean": 0.0023221899052738226,
+    "max": 0.04401587562292508
+  },
+  "peak_ram_gb": 17.212200164794922
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-04\meg\sub-04_task-Appleseed_channels.tsv.
+sub-04: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(2), np.int32(3), np.int32(8), np.int32(29), np.int32(39)]
+=== sub-04 baseline (14:49:18) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-04\meg\sub-04_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 719 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 030', 'MEG 056', 'MEG 067']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 87.5 mm
+INFO    :  Raw tsss: Using origin -3.4, 1.3, 42.3 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 115', 'MEG 149', 'MEG 155', 'MEG 157']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115', 'MEG 149', 'MEG 155', 'MEG 157']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-04\meg\sub-04_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-04\meg\sub-04_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-04\meg\sub-04_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 030', 'MEG 056', 'MEG 067']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 87.5 mm
+INFO    :  Raw tsss: Using origin -3.4, 1.3, 42.3 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "04", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.8742337753736859 to create sub-04...
+INFO    :  Scaling ico-4 source space for sub-04...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.2 s)
+split 2/12 done (12.6 s)
+split 3/12 done (18.8 s)
+split 4/12 done (25.2 s)
+split 5/12 done (31.5 s)
+split 6/12 done (37.8 s)
+split 7/12 done (44.0 s)
+split 8/12 done (50.4 s)
+split 9/12 done (56.6 s)
+split 10/12 done (63.0 s)
+split 11/12 done (69.3 s)
+split 12/12 done (75.7 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 17.87450259999605, 'original_seconds_per_target': 4.468625649999012, 'original_extrapolated_all_targets_hours': 4.718123915457291, 'max_abs_weight_difference': 0.0, 'identical_runs': '47/48', 'failed_agreement': True}
+{
+  "participant": "sub-04",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 591.0699288000033,
+    "preparation": 4.1948019999981625,
+    "numba_warmup_excluded": 3.1100003980100155e-05,
+    "optimized_total": 75.72726020000118,
+    "optimized_design": 18.25204319997283,
+    "optimized_gram": 2.142232599988347,
+    "optimized_cross_product": 39.78510190003726,
+    "optimized_boosting_loop": 15.300042900111293,
+    "evaluation": 39.43232859999989
+  },
+  "n_failed_runs": 1487,
+  "r": {
+    "mean": 0.017739588328541275,
+    "median": 0.011864186992540533,
+    "max": 0.12702040853619886,
+    "p95": 0.06310545889888085
+  },
+  "proportion_explained": {
+    "mean": 0.0006929832765931879,
+    "max": 0.016044562446012045
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-04 m4-phone (15:01:26) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.8 s)
+split 2/12 done (13.6 s)
+split 3/12 done (20.2 s)
+split 4/12 done (27.0 s)
+split 5/12 done (33.7 s)
+split 6/12 done (40.4 s)
+split 7/12 done (47.3 s)
+split 8/12 done (54.1 s)
+split 9/12 done (60.9 s)
+split 10/12 done (67.7 s)
+split 11/12 done (74.6 s)
+split 12/12 done (81.4 s)
+{
+  "participant": "sub-04",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.028083600001992,
+    "preparation": 4.711565500008874,
+    "numba_warmup_excluded": 2.8099995688535273e-05,
+    "optimized_total": 81.40454469999531,
+    "optimized_design": 20.937921000018832,
+    "optimized_gram": 2.480833099994925,
+    "optimized_cross_product": 40.712811500095995,
+    "optimized_boosting_loop": 17.006816299966886,
+    "evaluation": 39.941872999988846
+  },
+  "n_failed_runs": 1102,
+  "r": {
+    "mean": 0.01844655274595246,
+    "median": 0.012240258537413876,
+    "max": 0.1284571555173799,
+    "p95": 0.06522274507283017
+  },
+  "proportion_explained": {
+    "mean": 0.0007387608558273062,
+    "max": 0.016409498328289085
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-04 m4-current-word (15:03:42) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.0 s)
+split 2/12 done (13.7 s)
+split 3/12 done (20.6 s)
+split 4/12 done (27.3 s)
+split 5/12 done (34.1 s)
+split 6/12 done (41.0 s)
+split 7/12 done (47.8 s)
+split 8/12 done (54.7 s)
+split 9/12 done (61.4 s)
+split 10/12 done (68.3 s)
+split 11/12 done (75.0 s)
+split 12/12 done (81.9 s)
+{
+  "participant": "sub-04",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 8.951651100011077,
+    "preparation": 4.608910199996899,
+    "numba_warmup_excluded": 2.680000034160912e-05,
+    "optimized_total": 81.9061284000054,
+    "optimized_design": 21.049987699952908,
+    "optimized_gram": 2.473020400007954,
+    "optimized_cross_product": 41.090029999933904,
+    "optimized_boosting_loop": 17.030114999986836,
+    "evaluation": 39.60427369999525
+  },
+  "n_failed_runs": 1115,
+  "r": {
+    "mean": 0.02015908330916724,
+    "median": 0.013297452701777448,
+    "max": 0.1416389325604701,
+    "p95": 0.07093647130928502
+  },
+  "proportion_explained": {
+    "mean": 0.0008916018114825556,
+    "max": 0.020054124212258717
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-04 m4-next-word (15:05:57) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.9 s)
+split 2/12 done (13.7 s)
+split 3/12 done (20.5 s)
+split 4/12 done (27.3 s)
+split 5/12 done (34.2 s)
+split 6/12 done (40.9 s)
+split 7/12 done (47.8 s)
+split 8/12 done (54.6 s)
+split 9/12 done (61.4 s)
+split 10/12 done (68.3 s)
+split 11/12 done (75.1 s)
+split 12/12 done (82.0 s)
+{
+  "participant": "sub-04",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 8.901575700001558,
+    "preparation": 4.493806400001631,
+    "numba_warmup_excluded": 2.649999805726111e-05,
+    "optimized_total": 81.98980379999557,
+    "optimized_design": 21.115660700001172,
+    "optimized_gram": 2.5375745999772334,
+    "optimized_cross_product": 40.86446570005501,
+    "optimized_boosting_loop": 17.2003713001468,
+    "evaluation": 39.713375699997414
+  },
+  "n_failed_runs": 1118,
+  "r": {
+    "mean": 0.017348016763242352,
+    "median": 0.011205875796865555,
+    "max": 0.12907118518735253,
+    "p95": 0.06308360880819971
+  },
+  "proportion_explained": {
+    "mean": 0.0006799243320574933,
+    "max": 0.016571296491051712
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-05\meg\sub-05_task-Appleseed_channels.tsv.
+sub-05: using dataset ICA, excluded components: [np.int32(0), np.int32(3), np.int32(5), np.int32(8), np.int32(9)]
+=== sub-05 baseline (15:08:14) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-05\meg\sub-05_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 691 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115', 'MEG 147']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 99.9 mm
+INFO    :  Raw tsss: Using origin 1.0, -0.5, 47.4 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 112']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 112', 'MEG 115', 'MEG 147']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-05\meg\sub-05_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-05\meg\sub-05_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-05\meg\sub-05_task-Tone_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115', 'MEG 147']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 99.9 mm
+INFO    :  Raw tsss: Using origin 1.0, -0.5, 47.4 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191211\meg\sub-emptyroom_ses-20191211_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "05", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 1.0352344255785755 to create sub-05...
+INFO    :  Scaling ico-4 source space for sub-05...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.6 s)
+split 2/12 done (13.2 s)
+split 3/12 done (19.7 s)
+split 4/12 done (26.3 s)
+split 5/12 done (32.8 s)
+split 6/12 done (39.2 s)
+split 7/12 done (45.8 s)
+split 8/12 done (52.4 s)
+split 9/12 done (58.8 s)
+split 10/12 done (65.4 s)
+split 11/12 done (71.9 s)
+split 12/12 done (78.5 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 18.87542630000098, 'original_seconds_per_target': 4.718856575000245, 'original_extrapolated_all_targets_hours': 4.982326067104426, 'max_abs_weight_difference': 0.0, 'identical_runs': '46/48', 'failed_agreement': True}
+{
+  "participant": "sub-05",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 729.6141640999995,
+    "preparation": 4.610844700000598,
+    "numba_warmup_excluded": 2.9000002541579306e-05,
+    "optimized_total": 78.45683290000306,
+    "optimized_design": 18.643836299990653,
+    "optimized_gram": 2.1712212999846088,
+    "optimized_cross_product": 40.071815499977674,
+    "optimized_boosting_loop": 17.29563710001821,
+    "evaluation": 39.04588629999489
+  },
+  "n_failed_runs": 438,
+  "r": {
+    "mean": 0.02730678277061541,
+    "median": 0.01960331710221191,
+    "max": 0.1491000509411033,
+    "p95": 0.08133857162142319
+  },
+  "proportion_explained": {
+    "mean": 0.0013612583003606682,
+    "max": 0.021943491325801534
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-05 m4-phone (15:22:45) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.1 s)
+split 2/12 done (14.1 s)
+split 3/12 done (21.0 s)
+split 4/12 done (28.0 s)
+split 5/12 done (35.0 s)
+split 6/12 done (41.9 s)
+split 7/12 done (48.9 s)
+split 8/12 done (55.9 s)
+split 9/12 done (62.8 s)
+split 10/12 done (69.8 s)
+split 11/12 done (76.9 s)
+split 12/12 done (83.9 s)
+{
+  "participant": "sub-05",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 8.948390100005781,
+    "preparation": 4.51218130000052,
+    "numba_warmup_excluded": 2.680000034160912e-05,
+    "optimized_total": 83.92793740000343,
+    "optimized_design": 21.0026015000185,
+    "optimized_gram": 2.5283346000214806,
+    "optimized_cross_product": 41.0765685999213,
+    "optimized_boosting_loop": 19.030632100097137,
+    "evaluation": 39.26136289999704
+  },
+  "n_failed_runs": 275,
+  "r": {
+    "mean": 0.028162863401170458,
+    "median": 0.02028188643955079,
+    "max": 0.15042985073819926,
+    "p95": 0.08345447330684985
+  },
+  "proportion_explained": {
+    "mean": 0.0014299304400955729,
+    "max": 0.022391959209579815
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-05 m4-current-word (15:25:02) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.2 s)
+split 2/12 done (14.2 s)
+split 3/12 done (21.1 s)
+split 4/12 done (28.1 s)
+split 5/12 done (35.1 s)
+split 6/12 done (42.1 s)
+split 7/12 done (49.0 s)
+split 8/12 done (56.0 s)
+split 9/12 done (63.0 s)
+split 10/12 done (70.1 s)
+split 11/12 done (77.1 s)
+split 12/12 done (84.3 s)
+{
+  "participant": "sub-05",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 8.789838400000008,
+    "preparation": 4.641609700003755,
+    "numba_warmup_excluded": 2.7799993404187262e-05,
+    "optimized_total": 84.25112380000064,
+    "optimized_design": 21.180417600029614,
+    "optimized_gram": 2.5601347999909194,
+    "optimized_cross_product": 40.83065489989531,
+    "optimized_boosting_loop": 19.38631130005524,
+    "evaluation": 39.144151400003466
+  },
+  "n_failed_runs": 213,
+  "r": {
+    "mean": 0.03007222292120288,
+    "median": 0.021754079060072318,
+    "max": 0.16002692347262437,
+    "p95": 0.0870740873184127
+  },
+  "proportion_explained": {
+    "mean": 0.001601006477651854,
+    "max": 0.025407374747404066
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-05 m4-next-word (15:27:19) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.1 s)
+split 2/12 done (14.2 s)
+split 3/12 done (21.1 s)
+split 4/12 done (28.1 s)
+split 5/12 done (35.1 s)
+split 6/12 done (42.1 s)
+split 7/12 done (49.2 s)
+split 8/12 done (56.3 s)
+split 9/12 done (63.2 s)
+split 10/12 done (70.4 s)
+split 11/12 done (77.4 s)
+split 12/12 done (84.5 s)
+{
+  "participant": "sub-05",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 8.93613319999713,
+    "preparation": 4.500197500005015,
+    "numba_warmup_excluded": 2.81000102404505e-05,
+    "optimized_total": 84.51308450000943,
+    "optimized_design": 21.140637299991795,
+    "optimized_gram": 2.5662707000010414,
+    "optimized_cross_product": 41.21207169996342,
+    "optimized_boosting_loop": 19.298748599961982,
+    "evaluation": 39.146304699999746
+  },
+  "n_failed_runs": 274,
+  "r": {
+    "mean": 0.027543924977612454,
+    "median": 0.019767834514343115,
+    "max": 0.1496917549699282,
+    "p95": 0.08256538602391114
+  },
+  "proportion_explained": {
+    "mean": 0.0013861357725724088,
+    "max": 0.02212326369080042
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-06\meg\sub-06_task-Appleseed_channels.tsv.
+sub-06: using dataset ICA, excluded components: [np.int32(1), np.int32(2), np.int32(15), np.int32(16)]
+=== sub-06 baseline (15:29:38) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-06\meg\sub-06_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 723 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 95.7 mm
+INFO    :  Raw tsss: Using origin -2.7, 7.3, 42.5 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 075']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 075', 'MEG 115']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-06\meg\sub-06_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-06\meg\sub-06_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-06\meg\sub-06_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20191212\meg\sub-emptyroom_ses-20191212_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191212\meg\sub-emptyroom_ses-20191212_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 001', 'MEG 016', 'MEG 024', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 95.7 mm
+INFO    :  Raw tsss: Using origin -2.7, 7.3, 42.5 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191212\meg\sub-emptyroom_ses-20191212_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191212\meg\sub-emptyroom_ses-20191212_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "06", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.944947564902573 to create sub-06...
+INFO    :  Scaling ico-4 source space for sub-06...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.1 s)
+split 2/12 done (13.9 s)
+split 3/12 done (20.8 s)
+split 4/12 done (27.6 s)
+split 5/12 done (34.7 s)
+split 6/12 done (41.7 s)
+split 7/12 done (48.6 s)
+split 8/12 done (55.6 s)
+split 9/12 done (62.5 s)
+split 10/12 done (69.4 s)
+split 11/12 done (76.4 s)
+split 12/12 done (83.3 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 18.79599230000167, 'original_seconds_per_target': 4.698998075000418, 'original_extrapolated_all_targets_hours': 4.961358800854608, 'max_abs_weight_difference': 0.0, 'identical_runs': '45/48', 'failed_agreement': True}
+{
+  "participant": "sub-06",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 723.6762389999931,
+    "preparation": 4.65705040001194,
+    "numba_warmup_excluded": 2.7299989596940577e-05,
+    "optimized_total": 83.28890370001318,
+    "optimized_design": 19.147855100003653,
+    "optimized_gram": 2.3105469000001904,
+    "optimized_cross_product": 40.175245799924596,
+    "optimized_boosting_loop": 21.33583730009559,
+    "evaluation": 39.90633289999096
+  },
+  "n_failed_runs": 766,
+  "r": {
+    "mean": 0.043733484562289225,
+    "median": 0.02876511496643852,
+    "max": 0.24843093780208908,
+    "p95": 0.13807730353039785
+  },
+  "proportion_explained": {
+    "mean": 0.003889519530352634,
+    "max": 0.06143943981650224
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-06 m4-phone (15:44:08) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.6 s)
+split 2/12 done (15.0 s)
+split 3/12 done (22.5 s)
+split 4/12 done (29.8 s)
+split 5/12 done (37.2 s)
+split 6/12 done (44.6 s)
+split 7/12 done (51.9 s)
+split 8/12 done (59.5 s)
+split 9/12 done (66.9 s)
+split 10/12 done (74.3 s)
+split 11/12 done (81.8 s)
+split 12/12 done (89.2 s)
+{
+  "participant": "sub-06",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 8.968896300008055,
+    "preparation": 4.74343429999135,
+    "numba_warmup_excluded": 2.5899993488565087e-05,
+    "optimized_total": 89.23823329999868,
+    "optimized_design": 21.802607999998145,
+    "optimized_gram": 2.5536936999851605,
+    "optimized_cross_product": 41.284056900040014,
+    "optimized_boosting_loop": 23.252499199908925,
+    "evaluation": 40.0191221999994
+  },
+  "n_failed_runs": 598,
+  "r": {
+    "mean": 0.045333937890792986,
+    "median": 0.030003446272749115,
+    "max": 0.2514677776956324,
+    "p95": 0.1427291633337669
+  },
+  "proportion_explained": {
+    "mean": 0.0041438365986439215,
+    "max": 0.06307170928505068
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-06 m4-current-word (15:46:32) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (14.9 s)
+split 3/12 done (22.3 s)
+split 4/12 done (29.7 s)
+split 5/12 done (37.1 s)
+split 6/12 done (44.5 s)
+split 7/12 done (51.8 s)
+split 8/12 done (59.2 s)
+split 9/12 done (66.5 s)
+split 10/12 done (73.8 s)
+split 11/12 done (81.2 s)
+split 12/12 done (88.6 s)
+{
+  "participant": "sub-06",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 8.984169000003021,
+    "preparation": 4.654149299996789,
+    "numba_warmup_excluded": 2.9999995604157448e-05,
+    "optimized_total": 88.60894160000316,
+    "optimized_design": 21.454524000015226,
+    "optimized_gram": 2.5672966999554774,
+    "optimized_cross_product": 41.29951289999008,
+    "optimized_boosting_loop": 22.95099469998968,
+    "evaluation": 40.12715279999247
+  },
+  "n_failed_runs": 487,
+  "r": {
+    "mean": 0.04757247324289891,
+    "median": 0.03255538858500543,
+    "max": 0.25666447379007223,
+    "p95": 0.1469307136144981
+  },
+  "proportion_explained": {
+    "mean": 0.004461548753233758,
+    "max": 0.06581405151150621
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+=== sub-06 m4-next-word (15:48:55) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (15.0 s)
+split 3/12 done (22.4 s)
+split 4/12 done (29.8 s)
+split 5/12 done (37.3 s)
+split 6/12 done (44.7 s)
+split 7/12 done (52.0 s)
+split 8/12 done (59.5 s)
+split 9/12 done (66.9 s)
+split 10/12 done (74.3 s)
+split 11/12 done (81.9 s)
+split 12/12 done (89.3 s)
+{
+  "participant": "sub-06",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.128496900011669,
+    "preparation": 4.7977089999913005,
+    "numba_warmup_excluded": 2.609999501146376e-05,
+    "optimized_total": 89.34227850000025,
+    "optimized_design": 21.796684799992363,
+    "optimized_gram": 2.5286387000232935,
+    "optimized_cross_product": 41.228564199918765,
+    "optimized_boosting_loop": 23.441492500089225,
+    "evaluation": 40.040471800006344
+  },
+  "n_failed_runs": 525,
+  "r": {
+    "mean": 0.04386728049828364,
+    "median": 0.02896019627108503,
+    "max": 0.2488508936864138,
+    "p95": 0.13898195827867696
+  },
+  "proportion_explained": {
+    "mean": 0.003914160504049285,
+    "max": 0.06169412206451519
+  },
+  "peak_ram_gb": 18.20415496826172
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-07\meg\sub-07_task-Appleseed_channels.tsv.
+sub-07: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(3), np.int32(10), np.int32(11), np.int32(22), np.int32(49)]
+=== sub-07 baseline (15:51:20) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-07\meg\sub-07_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 725 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 99.2 mm
+INFO    :  Raw tsss: Using origin 0.5, 13.7, 55.7 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 075', 'MEG 103', 'MEG 157']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 075', 'MEG 103', 'MEG 115', 'MEG 157']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-07\meg\sub-07_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-07\meg\sub-07_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-07\meg\sub-07_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20191213\meg\sub-emptyroom_ses-20191213_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191213\meg\sub-emptyroom_ses-20191213_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 115']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 99.2 mm
+INFO    :  Raw tsss: Using origin 0.5, 13.7, 55.7 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191213\meg\sub-emptyroom_ses-20191213_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20191213\meg\sub-emptyroom_ses-20191213_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "07", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.9964168045717444 to create sub-07...
+INFO    :  Scaling ico-4 source space for sub-07...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.9 s)
+split 2/12 done (13.9 s)
+split 3/12 done (20.8 s)
+split 4/12 done (27.6 s)
+split 5/12 done (34.5 s)
+split 6/12 done (41.3 s)
+split 7/12 done (48.1 s)
+split 8/12 done (55.1 s)
+split 9/12 done (61.9 s)
+split 10/12 done (68.8 s)
+split 11/12 done (75.7 s)
+split 12/12 done (82.5 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 21.26826670000446, 'original_seconds_per_target': 5.317066675001115, 'original_extrapolated_all_targets_hours': 5.61393623102201, 'max_abs_weight_difference': 1.734723475976807e-18, 'identical_runs': '46/48', 'failed_agreement': True}
+{
+  "participant": "sub-07",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 664.6629014000064,
+    "preparation": 4.737527500008582,
+    "numba_warmup_excluded": 2.7000001864507794e-05,
+    "optimized_total": 82.53470190000371,
+    "optimized_design": 19.11557759999414,
+    "optimized_gram": 2.211069699958898,
+    "optimized_cross_product": 40.09539850024157,
+    "optimized_boosting_loop": 20.792408099936438,
+    "evaluation": 39.8388777999935
+  },
+  "n_failed_runs": 451,
+  "r": {
+    "mean": 0.04441038757405057,
+    "median": 0.03351431963577054,
+    "max": 0.23481534151701522,
+    "p95": 0.12946620594869476
+  },
+  "proportion_explained": {
+    "mean": 0.003509131935258413,
+    "max": 0.05478290974555666
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-07 m4-phone (16:04:53) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (14.9 s)
+split 3/12 done (22.3 s)
+split 4/12 done (29.6 s)
+split 5/12 done (36.9 s)
+split 6/12 done (44.3 s)
+split 7/12 done (51.7 s)
+split 8/12 done (59.1 s)
+split 9/12 done (66.5 s)
+split 10/12 done (73.9 s)
+split 11/12 done (81.4 s)
+split 12/12 done (88.7 s)
+{
+  "participant": "sub-07",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.095780100004049,
+    "preparation": 4.685107199999038,
+    "numba_warmup_excluded": 2.7000001864507794e-05,
+    "optimized_total": 88.71048580000934,
+    "optimized_design": 21.77758280003036,
+    "optimized_gram": 2.68341089997557,
+    "optimized_cross_product": 41.25492719991598,
+    "optimized_boosting_loop": 22.658666500021354,
+    "evaluation": 40.202309300002526
+  },
+  "n_failed_runs": 334,
+  "r": {
+    "mean": 0.045923061431789265,
+    "median": 0.03457061318573294,
+    "max": 0.24122255904752013,
+    "p95": 0.1329119939020974
+  },
+  "proportion_explained": {
+    "mean": 0.003743430488020985,
+    "max": 0.05768466699811525
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-07 m4-current-word (16:07:16) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (14.9 s)
+split 3/12 done (22.3 s)
+split 4/12 done (29.7 s)
+split 5/12 done (37.1 s)
+split 6/12 done (44.5 s)
+split 7/12 done (52.0 s)
+split 8/12 done (59.4 s)
+split 9/12 done (66.9 s)
+split 10/12 done (74.3 s)
+split 11/12 done (81.9 s)
+split 12/12 done (89.2 s)
+{
+  "participant": "sub-07",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 9.069391899989569,
+    "preparation": 4.862459800002398,
+    "numba_warmup_excluded": 2.7799993404187262e-05,
+    "optimized_total": 89.15739799999574,
+    "optimized_design": 22.20380339997064,
+    "optimized_gram": 2.5474607000069227,
+    "optimized_cross_product": 41.20174569990195,
+    "optimized_boosting_loop": 22.86361990000296,
+    "evaluation": 40.30085189999954
+  },
+  "n_failed_runs": 270,
+  "r": {
+    "mean": 0.04902521271383271,
+    "median": 0.03717958798342685,
+    "max": 0.25069409567022083,
+    "p95": 0.13877405548901675
+  },
+  "proportion_explained": {
+    "mean": 0.004204212887745526,
+    "max": 0.06262433147660551
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-07 m4-next-word (16:09:40) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (15.0 s)
+split 3/12 done (22.4 s)
+split 4/12 done (29.8 s)
+split 5/12 done (37.3 s)
+split 6/12 done (44.7 s)
+split 7/12 done (52.2 s)
+split 8/12 done (59.7 s)
+split 9/12 done (67.0 s)
+split 10/12 done (74.5 s)
+split 11/12 done (82.0 s)
+split 12/12 done (89.4 s)
+{
+  "participant": "sub-07",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.124671400000807,
+    "preparation": 4.674494899998535,
+    "numba_warmup_excluded": 3.0100010917522013e-05,
+    "optimized_total": 89.35273899999447,
+    "optimized_design": 21.859857000017655,
+    "optimized_gram": 2.596856000003754,
+    "optimized_cross_product": 41.331956999900285,
+    "optimized_boosting_loop": 23.219625400015502,
+    "evaluation": 40.105664899994736
+  },
+  "n_failed_runs": 248,
+  "r": {
+    "mean": 0.04546919518729129,
+    "median": 0.033930598312425675,
+    "max": 0.23913567579057585,
+    "p95": 0.13142918175149854
+  },
+  "proportion_explained": {
+    "mean": 0.003677685086881565,
+    "max": 0.056710219493266045
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-08\meg\sub-08_task-Appleseed_channels.tsv.
+sub-08: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(3), np.int32(5), np.int32(8), np.int32(13), np.int32(14), np.int32(18), np.int32(19), np.int32(28)]
+=== sub-08 baseline (16:12:05) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-08\meg\sub-08_task-Appleseed_meg.fif
+INFO    :  Raw tsss: annotating 21 segments as BAD_flat (8.9 s)
+INFO    :  Raw tsss: Scanning for bad channels in 683 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 89.7 mm
+INFO    :  Raw tsss: Using origin 0.8, 9.3, 43.1 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-08\meg\sub-08_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-08\meg\sub-08_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-08\meg\sub-08_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20200219\meg\sub-emptyroom_ses-20200219_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200219\meg\sub-emptyroom_ses-20200219_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 89.7 mm
+INFO    :  Raw tsss: Using origin 0.8, 9.3, 43.1 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200219\meg\sub-emptyroom_ses-20200219_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200219\meg\sub-emptyroom_ses-20200219_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "08", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.9282489133969647 to create sub-08...
+INFO    :  Scaling ico-4 source space for sub-08...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.1 s)
+split 2/12 done (14.3 s)
+split 3/12 done (21.4 s)
+split 4/12 done (28.3 s)
+split 5/12 done (35.5 s)
+split 6/12 done (42.6 s)
+split 7/12 done (49.7 s)
+split 8/12 done (56.7 s)
+split 9/12 done (63.6 s)
+split 10/12 done (70.6 s)
+split 11/12 done (77.6 s)
+split 12/12 done (84.7 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 21.657947700005025, 'original_seconds_per_target': 5.414486925001256, 'original_extrapolated_all_targets_hours': 5.716795778313826, 'max_abs_weight_difference': 0.0, 'identical_runs': '46/48', 'failed_agreement': True}
+{
+  "participant": "sub-08",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 648.1672863999993,
+    "preparation": 4.612311899996712,
+    "numba_warmup_excluded": 3.12999909510836e-05,
+    "optimized_total": 84.65965439999127,
+    "optimized_design": 19.029150500020478,
+    "optimized_gram": 2.307232399980421,
+    "optimized_cross_product": 40.3469973000756,
+    "optimized_boosting_loop": 22.641028399957577,
+    "evaluation": 40.15895469998941
+  },
+  "n_failed_runs": 437,
+  "r": {
+    "mean": 0.05195518566422093,
+    "median": 0.03641929219574133,
+    "max": 0.24342321552572602,
+    "p95": 0.14765841250281847
+  },
+  "proportion_explained": {
+    "mean": 0.004868688235887236,
+    "max": 0.0590850958869612
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-08 m4-phone (16:25:24) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.6 s)
+split 2/12 done (15.1 s)
+split 3/12 done (22.6 s)
+split 4/12 done (30.1 s)
+split 5/12 done (37.7 s)
+split 6/12 done (45.2 s)
+split 7/12 done (52.7 s)
+split 8/12 done (60.2 s)
+split 9/12 done (67.6 s)
+split 10/12 done (75.1 s)
+split 11/12 done (82.7 s)
+split 12/12 done (90.2 s)
+{
+  "participant": "sub-08",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.071530599991092,
+    "preparation": 4.785604400007287,
+    "numba_warmup_excluded": 3.1199990189634264e-05,
+    "optimized_total": 90.19935140000598,
+    "optimized_design": 21.61360640003113,
+    "optimized_gram": 2.6091656999924453,
+    "optimized_cross_product": 41.18972190012573,
+    "optimized_boosting_loop": 24.425173999959952,
+    "evaluation": 40.33934210000734
+  },
+  "n_failed_runs": 334,
+  "r": {
+    "mean": 0.0535753773608498,
+    "median": 0.0378327433635704,
+    "max": 0.2468831354366285,
+    "p95": 0.15072799644185483
+  },
+  "proportion_explained": {
+    "mean": 0.005139070432615006,
+    "max": 0.06079310516526204
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-08 m4-current-word (16:27:49) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (15.0 s)
+split 3/12 done (22.6 s)
+split 4/12 done (30.0 s)
+split 5/12 done (37.6 s)
+split 6/12 done (45.1 s)
+split 7/12 done (52.7 s)
+split 8/12 done (60.2 s)
+split 9/12 done (67.6 s)
+split 10/12 done (75.0 s)
+split 11/12 done (82.5 s)
+split 12/12 done (89.9 s)
+{
+  "participant": "sub-08",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 8.940105800007586,
+    "preparation": 4.467193799995584,
+    "numba_warmup_excluded": 3.090000245720148e-05,
+    "optimized_total": 89.92730350000784,
+    "optimized_design": 21.60346740001114,
+    "optimized_gram": 2.574874700017972,
+    "optimized_cross_product": 41.00788619995001,
+    "optimized_boosting_loop": 24.38567059993511,
+    "evaluation": 40.25507420000213
+  },
+  "n_failed_runs": 300,
+  "r": {
+    "mean": 0.05599629877903146,
+    "median": 0.03972118020695778,
+    "max": 0.2538856725239571,
+    "p95": 0.15659917802672482
+  },
+  "proportion_explained": {
+    "mean": 0.005569956660977913,
+    "max": 0.06435964777366021
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-08 m4-next-word (16:30:13) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.6 s)
+split 2/12 done (15.3 s)
+split 3/12 done (23.0 s)
+split 4/12 done (30.6 s)
+split 5/12 done (38.2 s)
+split 6/12 done (45.8 s)
+split 7/12 done (53.4 s)
+split 8/12 done (61.0 s)
+split 9/12 done (68.6 s)
+split 10/12 done (76.2 s)
+split 11/12 done (83.9 s)
+split 12/12 done (91.5 s)
+{
+  "participant": "sub-08",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.136404299992137,
+    "preparation": 4.7787578999996185,
+    "numba_warmup_excluded": 2.8399997972883284e-05,
+    "optimized_total": 91.47032819999731,
+    "optimized_design": 21.81343189999461,
+    "optimized_gram": 2.66907619999256,
+    "optimized_cross_product": 41.43656479996571,
+    "optimized_boosting_loop": 25.18418479996035,
+    "evaluation": 40.32893059999333
+  },
+  "n_failed_runs": 286,
+  "r": {
+    "mean": 0.052618556463496974,
+    "median": 0.037153574999927476,
+    "max": 0.24673985128393858,
+    "p95": 0.1492883781138102
+  },
+  "proportion_explained": {
+    "mean": 0.004989651153470183,
+    "max": 0.060317875083575445
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-09\meg\sub-09_task-Appleseed_channels.tsv.
+sub-09: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(2), np.int32(9), np.int32(18)]
+=== sub-09 baseline (16:32:40) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-09\meg\sub-09_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 691 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 099', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 89.4 mm
+INFO    :  Raw tsss: Using origin 2.9, 13.2, 47.0 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-09\meg\sub-09_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-09\meg\sub-09_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-09\meg\sub-09_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20200304\meg\sub-emptyroom_ses-20200304_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200304\meg\sub-emptyroom_ses-20200304_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 099', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 89.4 mm
+INFO    :  Raw tsss: Using origin 2.9, 13.2, 47.0 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200304\meg\sub-emptyroom_ses-20200304_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200304\meg\sub-emptyroom_ses-20200304_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "09", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.9036252843751581 to create sub-09...
+INFO    :  Scaling ico-4 source space for sub-09...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.8 s)
+split 2/12 done (13.5 s)
+split 3/12 done (20.2 s)
+split 4/12 done (26.9 s)
+split 5/12 done (33.7 s)
+split 6/12 done (40.4 s)
+split 7/12 done (47.1 s)
+split 8/12 done (53.9 s)
+split 9/12 done (60.6 s)
+split 10/12 done (67.4 s)
+split 11/12 done (74.0 s)
+split 12/12 done (80.6 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 19.927994300000137, 'original_seconds_per_target': 4.981998575000034, 'original_extrapolated_all_targets_hours': 5.260160162104203, 'max_abs_weight_difference': 1.734723475976807e-18, 'identical_runs': '45/48', 'failed_agreement': True}
+{
+  "participant": "sub-09",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 823.0104071000096,
+    "preparation": 4.689817499995115,
+    "numba_warmup_excluded": 3.0100010917522013e-05,
+    "optimized_total": 80.55734640000446,
+    "optimized_design": 18.922898100005114,
+    "optimized_gram": 2.2503544999781298,
+    "optimized_cross_product": 40.38265509987832,
+    "optimized_boosting_loop": 18.71565330006706,
+    "evaluation": 39.95502910000505
+  },
+  "n_failed_runs": 608,
+  "r": {
+    "mean": 0.037119747659281326,
+    "median": 0.027894030942195655,
+    "max": 0.17254344027653576,
+    "p95": 0.10694136268389523
+  },
+  "proportion_explained": {
+    "mean": 0.0023919577053630437,
+    "max": 0.029505553231464865
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-09 m4-phone (16:48:49) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.4 s)
+split 2/12 done (14.7 s)
+split 3/12 done (21.8 s)
+split 4/12 done (29.0 s)
+split 5/12 done (36.3 s)
+split 6/12 done (43.5 s)
+split 7/12 done (62.2 s)
+split 8/12 done (92.4 s)
+split 9/12 done (121.3 s)
+split 10/12 done (150.6 s)
+split 11/12 done (179.6 s)
+split 12/12 done (208.1 s)
+{
+  "participant": "sub-09",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.140135399997234,
+    "preparation": 4.706662599986885,
+    "numba_warmup_excluded": 2.9799994081258774e-05,
+    "optimized_total": 208.14867650000087,
+    "optimized_design": 50.44942830002401,
+    "optimized_gram": 6.141356799984351,
+    "optimized_cross_product": 90.65087670007779,
+    "optimized_boosting_loop": 60.0919128000678,
+    "evaluation": 131.8705861000053
+  },
+  "n_failed_runs": 474,
+  "r": {
+    "mean": 0.03827670313290129,
+    "median": 0.028759105283135498,
+    "max": 0.17706928991832768,
+    "p95": 0.10978919807484802
+  },
+  "proportion_explained": {
+    "mean": 0.0025323705796257362,
+    "max": 0.03109733211783694
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-09 m4-current-word (16:54:44) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (28.7 s)
+split 2/12 done (58.1 s)
+split 3/12 done (73.8 s)
+split 4/12 done (80.9 s)
+split 5/12 done (105.5 s)
+split 6/12 done (134.0 s)
+split 7/12 done (146.1 s)
+split 8/12 done (153.4 s)
+split 9/12 done (160.6 s)
+split 10/12 done (167.9 s)
+split 11/12 done (175.2 s)
+split 12/12 done (182.5 s)
+{
+  "participant": "sub-09",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 41.19153070000175,
+    "preparation": 19.863054000001284,
+    "numba_warmup_excluded": 9.629999112803489e-05,
+    "optimized_total": 182.46865640000033,
+    "optimized_design": 50.75279669999145,
+    "optimized_gram": 6.058724599977722,
+    "optimized_cross_product": 77.11233219983114,
+    "optimized_boosting_loop": 47.88532570003008,
+    "evaluation": 40.590316300003906
+  },
+  "n_failed_runs": 378,
+  "r": {
+    "mean": 0.040242582643407,
+    "median": 0.030568122391459153,
+    "max": 0.1840346862151288,
+    "p95": 0.11331081974236447
+  },
+  "proportion_explained": {
+    "mean": 0.002765335915752461,
+    "max": 0.03372481552148543
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-09 m4-next-word (16:59:29) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.3 s)
+split 2/12 done (14.5 s)
+split 3/12 done (21.7 s)
+split 4/12 done (28.7 s)
+split 5/12 done (36.0 s)
+split 6/12 done (43.1 s)
+split 7/12 done (50.5 s)
+split 8/12 done (57.8 s)
+split 9/12 done (65.0 s)
+split 10/12 done (72.4 s)
+split 11/12 done (79.6 s)
+split 12/12 done (86.9 s)
+{
+  "participant": "sub-09",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 8.951926900001126,
+    "preparation": 4.683073700012756,
+    "numba_warmup_excluded": 3.440000000409782e-05,
+    "optimized_total": 86.85985539999092,
+    "optimized_design": 21.81974499997159,
+    "optimized_gram": 2.6094163000088884,
+    "optimized_cross_product": 40.932963000028394,
+    "optimized_boosting_loop": 21.181582900026115,
+    "evaluation": 40.661218099994585
+  },
+  "n_failed_runs": 324,
+  "r": {
+    "mean": 0.03766219946450466,
+    "median": 0.028105105336807844,
+    "max": 0.17558001840638102,
+    "p95": 0.10829978918060176
+  },
+  "proportion_explained": {
+    "mean": 0.002438732866700396,
+    "max": 0.03051571864818159
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-10\meg\sub-10_task-Appleseed_channels.tsv.
+sub-10: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(2), np.int32(5), np.int32(7), np.int32(10), np.int32(24)]
+=== sub-10 baseline (17:01:51) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-10\meg\sub-10_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 708 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 056', 'MEG 067']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 91.8 mm
+INFO    :  Raw tsss: Using origin 1.0, 8.2, 43.5 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 030', 'MEG 062']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 030', 'MEG 056', 'MEG 062', 'MEG 067']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-10\meg\sub-10_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-10\meg\sub-10_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-10\meg\sub-10_task-Tone_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 056', 'MEG 067']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 91.8 mm
+INFO    :  Raw tsss: Using origin 1.0, 8.2, 43.5 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  ['MEG 062']
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 056', 'MEG 062', 'MEG 067']
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200305\meg\sub-emptyroom_ses-20200305_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "10", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.9508240897833674 to create sub-10...
+INFO    :  Scaling ico-4 source space for sub-10...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.8 s)
+split 2/12 done (13.7 s)
+split 3/12 done (20.5 s)
+split 4/12 done (27.2 s)
+split 5/12 done (33.9 s)
+split 6/12 done (40.7 s)
+split 7/12 done (47.7 s)
+split 8/12 done (54.5 s)
+split 9/12 done (61.3 s)
+split 10/12 done (68.1 s)
+split 11/12 done (75.0 s)
+split 12/12 done (81.8 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 20.278913399990415, 'original_seconds_per_target': 5.069728349997604, 'original_extrapolated_all_targets_hours': 5.35278818287247, 'max_abs_weight_difference': 0.0, 'identical_runs': '47/48', 'failed_agreement': True}
+{
+  "participant": "sub-10",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 697.7617576000048,
+    "preparation": 4.78693440000643,
+    "numba_warmup_excluded": 2.9100003303028643e-05,
+    "optimized_total": 81.78007880000223,
+    "optimized_design": 19.1622901000228,
+    "optimized_gram": 2.2241034000035143,
+    "optimized_cross_product": 40.32708240006468,
+    "optimized_boosting_loop": 19.766496299926075,
+    "evaluation": 39.902845899996464
+  },
+  "n_failed_runs": 505,
+  "r": {
+    "mean": 0.04399512573916331,
+    "median": 0.03356359652712517,
+    "max": 0.23293580488679935,
+    "p95": 0.12787442465700466
+  },
+  "proportion_explained": {
+    "mean": 0.0035277131356857825,
+    "max": 0.054071609445901725
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-10 m4-phone (17:15:56) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.4 s)
+split 2/12 done (14.7 s)
+split 3/12 done (22.0 s)
+split 4/12 done (29.4 s)
+split 5/12 done (36.7 s)
+split 6/12 done (44.0 s)
+split 7/12 done (51.4 s)
+split 8/12 done (58.6 s)
+split 9/12 done (65.8 s)
+split 10/12 done (73.2 s)
+split 11/12 done (80.6 s)
+split 12/12 done (87.8 s)
+{
+  "participant": "sub-10",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.026531199997407,
+    "preparation": 4.6862257000029786,
+    "numba_warmup_excluded": 2.9000002541579306e-05,
+    "optimized_total": 87.80065319999994,
+    "optimized_design": 21.7794106999645,
+    "optimized_gram": 2.6408656000130577,
+    "optimized_cross_product": 41.07437430009304,
+    "optimized_boosting_loop": 21.981020100123715,
+    "evaluation": 40.075028599996585
+  },
+  "n_failed_runs": 352,
+  "r": {
+    "mean": 0.04575492395690423,
+    "median": 0.03455252667293338,
+    "max": 0.24583428014438563,
+    "p95": 0.13377273210949112
+  },
+  "proportion_explained": {
+    "mean": 0.003810485182471691,
+    "max": 0.060212535310401716
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-10 m4-current-word (17:18:18) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.4 s)
+split 2/12 done (14.8 s)
+split 3/12 done (22.1 s)
+split 4/12 done (29.5 s)
+split 5/12 done (36.8 s)
+split 6/12 done (44.2 s)
+split 7/12 done (51.6 s)
+split 8/12 done (58.9 s)
+split 9/12 done (66.1 s)
+split 10/12 done (73.5 s)
+split 11/12 done (80.8 s)
+split 12/12 done (88.0 s)
+{
+  "participant": "sub-10",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 9.136800000007497,
+    "preparation": 4.756062200001907,
+    "numba_warmup_excluded": 2.7000001864507794e-05,
+    "optimized_total": 88.0332766000065,
+    "optimized_design": 21.652853199993842,
+    "optimized_gram": 2.67093950000708,
+    "optimized_cross_product": 41.34523909993004,
+    "optimized_boosting_loop": 22.0326783000055,
+    "evaluation": 39.89904629999364
+  },
+  "n_failed_runs": 357,
+  "r": {
+    "mean": 0.046600822460488515,
+    "median": 0.035677066987342666,
+    "max": 0.23968315608797555,
+    "p95": 0.1353378831472879
+  },
+  "proportion_explained": {
+    "mean": 0.0039182258028260895,
+    "max": 0.05728876873737476
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-10 m4-next-word (17:20:40) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.2 s)
+split 2/12 done (14.5 s)
+split 3/12 done (21.9 s)
+split 4/12 done (29.2 s)
+split 5/12 done (36.5 s)
+split 6/12 done (43.9 s)
+split 7/12 done (51.2 s)
+split 8/12 done (58.5 s)
+split 9/12 done (65.9 s)
+split 10/12 done (73.2 s)
+split 11/12 done (80.5 s)
+split 12/12 done (87.8 s)
+{
+  "participant": "sub-10",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.104330999995,
+    "preparation": 4.374202599996352,
+    "numba_warmup_excluded": 2.7600006433203816e-05,
+    "optimized_total": 87.76537100000132,
+    "optimized_design": 21.703022499990766,
+    "optimized_gram": 2.595294999977341,
+    "optimized_cross_product": 41.36604279997118,
+    "optimized_boosting_loop": 21.774299000084284,
+    "evaluation": 40.1018272999936
+  },
+  "n_failed_runs": 329,
+  "r": {
+    "mean": 0.04414351164384438,
+    "median": 0.03360074912987792,
+    "max": 0.23317921794908145,
+    "p95": 0.12789216814194942
+  },
+  "proportion_explained": {
+    "mean": 0.0035538222297590545,
+    "max": 0.054156819100864784
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-11\meg\sub-11_task-Appleseed_channels.tsv.
+sub-11: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(2), np.int32(3), np.int32(4), np.int32(5)]
+=== sub-11 baseline (17:23:03) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-11\meg\sub-11_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 717 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 97.3 mm
+INFO    :  Raw tsss: Using origin -2.9, 8.1, 46.2 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-11\meg\sub-11_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-11\meg\sub-11_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-11\meg\sub-11_task-Tone_channels.tsv.
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 97.3 mm
+INFO    :  Raw tsss: Using origin -2.9, 8.1, 46.2 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "11", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 1.0005723749932638 to create sub-11...
+INFO    :  Scaling ico-4 source space for sub-11...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.9 s)
+split 2/12 done (14.1 s)
+split 3/12 done (21.2 s)
+split 4/12 done (27.9 s)
+split 5/12 done (34.9 s)
+split 6/12 done (42.0 s)
+split 7/12 done (48.8 s)
+split 8/12 done (55.8 s)
+split 9/12 done (62.5 s)
+split 10/12 done (69.3 s)
+split 11/12 done (76.3 s)
+split 12/12 done (83.2 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 22.759126899996772, 'original_seconds_per_target': 5.689781724999193, 'original_extrapolated_all_targets_hours': 6.007461204644981, 'max_abs_weight_difference': 0.0, 'identical_runs': '48/48', 'failed_agreement': True}
+{
+  "participant": "sub-11",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 759.1797912000038,
+    "preparation": 4.664080000002286,
+    "numba_warmup_excluded": 2.7299989596940577e-05,
+    "optimized_total": 83.23115159998997,
+    "optimized_design": 19.16001950003556,
+    "optimized_gram": 2.2821257000032347,
+    "optimized_cross_product": 40.38788139988901,
+    "optimized_boosting_loop": 21.086452900155564,
+    "evaluation": 39.731738700007554
+  },
+  "n_failed_runs": 917,
+  "r": {
+    "mean": 0.048750978381467094,
+    "median": 0.031752587640630915,
+    "max": 0.2823992751698734,
+    "p95": 0.15909889193677726
+  },
+  "proportion_explained": {
+    "mean": 0.0047725978067962305,
+    "max": 0.07909329640288476
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-11 m4-phone (17:38:13) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (15.2 s)
+split 3/12 done (22.7 s)
+split 4/12 done (29.9 s)
+split 5/12 done (37.4 s)
+split 6/12 done (45.0 s)
+split 7/12 done (52.3 s)
+split 8/12 done (59.8 s)
+split 9/12 done (67.0 s)
+split 10/12 done (74.3 s)
+split 11/12 done (81.8 s)
+split 12/12 done (89.2 s)
+{
+  "participant": "sub-11",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.140597000005073,
+    "preparation": 4.819332300001406,
+    "numba_warmup_excluded": 2.710000262595713e-05,
+    "optimized_total": 89.20646000000124,
+    "optimized_design": 21.974712099981843,
+    "optimized_gram": 2.6328652999800397,
+    "optimized_cross_product": 41.27445770009945,
+    "optimized_boosting_loop": 22.986667600052897,
+    "evaluation": 40.10627350000141
+  },
+  "n_failed_runs": 749,
+  "r": {
+    "mean": 0.049918684588407675,
+    "median": 0.032810660906498444,
+    "max": 0.28653331605747867,
+    "p95": 0.16208448692152475
+  },
+  "proportion_explained": {
+    "mean": 0.004972502324440104,
+    "max": 0.08159905105307563
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-11 m4-current-word (17:40:37) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (15.1 s)
+split 3/12 done (22.6 s)
+split 4/12 done (29.8 s)
+split 5/12 done (37.1 s)
+split 6/12 done (44.7 s)
+split 7/12 done (52.0 s)
+split 8/12 done (59.5 s)
+split 9/12 done (66.8 s)
+split 10/12 done (74.1 s)
+split 11/12 done (81.5 s)
+split 12/12 done (89.0 s)
+{
+  "participant": "sub-11",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 9.125399499986088,
+    "preparation": 4.6044547999917995,
+    "numba_warmup_excluded": 2.8000009479001164e-05,
+    "optimized_total": 88.99128380000184,
+    "optimized_design": 21.83074679999845,
+    "optimized_gram": 2.63845409998612,
+    "optimized_cross_product": 41.21633799999836,
+    "optimized_boosting_loop": 22.965982900059316,
+    "evaluation": 40.25311849999707
+  },
+  "n_failed_runs": 652,
+  "r": {
+    "mean": 0.05202097719042386,
+    "median": 0.03442695032431628,
+    "max": 0.29284512967923465,
+    "p95": 0.16529318742563825
+  },
+  "proportion_explained": {
+    "mean": 0.0053121269539072235,
+    "max": 0.08540975899391123
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-11 m4-next-word (17:43:00) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.4 s)
+split 2/12 done (15.2 s)
+split 3/12 done (22.7 s)
+split 4/12 done (29.7 s)
+split 5/12 done (37.1 s)
+split 6/12 done (44.7 s)
+split 7/12 done (52.0 s)
+split 8/12 done (59.5 s)
+split 9/12 done (66.8 s)
+split 10/12 done (74.1 s)
+split 11/12 done (96.9 s)
+split 12/12 done (127.8 s)
+{
+  "participant": "sub-11",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.21093230000406,
+    "preparation": 4.859009200008586,
+    "numba_warmup_excluded": 2.750000567175448e-05,
+    "optimized_total": 127.84677129999909,
+    "optimized_design": 28.652017000029446,
+    "optimized_gram": 3.3547619999735616,
+    "optimized_cross_product": 57.06540300005872,
+    "optimized_boosting_loop": 38.24100019990874,
+    "evaluation": 129.35534499998903
+  },
+  "n_failed_runs": 636,
+  "r": {
+    "mean": 0.0488541158123371,
+    "median": 0.03165128847152537,
+    "max": 0.28628308080965426,
+    "p95": 0.1602969835136105
+  },
+  "proportion_explained": {
+    "mean": 0.004834205687114581,
+    "max": 0.08116133938119563
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-12\meg\sub-12_task-Appleseed_channels.tsv.
+sub-12: using dataset ICA, excluded components: [np.int32(0), np.int32(1), np.int32(4), np.int32(8), np.int32(21), np.int32(34)]
+=== sub-12 baseline (17:47:34) ===
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-12\meg\sub-12_task-Appleseed_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 702 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 90.2 mm
+INFO    :  Raw tsss: Using origin 0.2, 7.5, 47.7 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-12\meg\sub-12_task-Appleseed_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-12\meg\sub-12_task-Appleseed_meg.fif...
+INFO    :  Creating bad-channels file at C:\code\0dataset\ds007870\derivatives\mne\sub-12\meg\sub-12_task-Tone_channels.tsv.
+INFO    :  Raw tsss: computing Maxwell filter for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_meg.fif
+INFO    :  Raw tsss: Scanning for bad channels in 24 intervals (5.0 s) ...
+INFO    :  Raw tsss: Bad MEG channels being reconstructed: ['MEG 016', 'MEG 030', 'MEG 056', 'MEG 067', 'MEG 118']
+INFO    :  Raw tsss: Automatic origin fit: head of radius 90.2 mm
+INFO    :  Raw tsss: Using origin 0.2, 7.5, 47.7 mm in the head frame
+INFO    :  Raw tsss: Static bad channels:  []
+INFO    :  Raw tsss: Static flat channels: []
+INFO    :  Raw 1-40: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_meg.fif...
+INFO    :  Raw ica-20: filtering for C:\code\0dataset\ds007870\sub-emptyroom\ses-20200306\meg\sub-emptyroom_ses-20200306_task-noise_meg.fif...
+WARNING :  1 new warning was issued during recording-epochs ({"subject": "12", "session": "", "acquisition": "", "run": "", "raw": "ica-20", "epoch": "story", "epoch_rejection": "", "reference": ""}; first: The measurement information indicates a low-pass frequency of 20.0 Hz. The decim=20 parameter will result in a sampling frequency of 50.0 Hz, which can cause aliasing artifacts. at C:\code\Eelbrain\eelbrain\_io\fiff.py:1224). Full details were written to C:\code\0dataset\ds007870\derivatives\eelbrain\logs\recording-epochs-warnings.toml. Previously recorded recording-epochs warnings will be suppressed in the terminal for this experiment.
+INFO    :  Scaling fsaverage by 0.909567167613026 to create sub-12...
+INFO    :  Scaling ico-4 source space for sub-12...
+Retrying after JobInputsChangedError: Inputs for 'trf' changed while its data was being loaded (response.dependencies.annot.dependencies.base.fingerprint.files[0].exists: False -> True). The job would compute an artifact from data that is already out of date, so it was not created; request it again to compute from the current data.
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (6.9 s)
+split 2/12 done (13.7 s)
+split 3/12 done (20.5 s)
+split 4/12 done (27.3 s)
+split 5/12 done (34.0 s)
+split 6/12 done (40.8 s)
+split 7/12 done (47.5 s)
+split 8/12 done (54.3 s)
+split 9/12 done (61.0 s)
+split 10/12 done (67.7 s)
+split 11/12 done (74.5 s)
+split 12/12 done (81.3 s)
+check vs. Cython: {'n_targets': 4, 'original_solver_seconds': 20.984139899999718, 'original_seconds_per_target': 5.2460349749999295, 'original_extrapolated_all_targets_hours': 5.538938594437425, 'max_abs_weight_difference': 0.0, 'identical_runs': '46/48', 'failed_agreement': True}
+{
+  "participant": "sub-12",
+  "model_name": "baseline",
+  "timing_seconds": {
+    "data_loading": 933.6529416999983,
+    "preparation": 4.579409199999645,
+    "numba_warmup_excluded": 2.8399997972883284e-05,
+    "optimized_total": 81.33798860000388,
+    "optimized_design": 19.154592700026114,
+    "optimized_gram": 2.240815199969802,
+    "optimized_cross_product": 40.120678699953714,
+    "optimized_boosting_loop": 19.519378400043934,
+    "evaluation": 39.77131589999772
+  },
+  "n_failed_runs": 353,
+  "r": {
+    "mean": 0.03949167857320791,
+    "median": 0.02805269393285179,
+    "max": 0.20468223572714467,
+    "p95": 0.1109063875436541
+  },
+  "proportion_explained": {
+    "mean": 0.0027863838957957075,
+    "max": 0.04126173338593708
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-12 m4-phone (18:05:35) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.5 s)
+split 2/12 done (14.8 s)
+split 3/12 done (22.1 s)
+split 4/12 done (29.3 s)
+split 5/12 done (36.8 s)
+split 6/12 done (44.0 s)
+split 7/12 done (51.3 s)
+split 8/12 done (58.6 s)
+split 9/12 done (66.0 s)
+split 10/12 done (73.3 s)
+split 11/12 done (80.7 s)
+split 12/12 done (88.1 s)
+{
+  "participant": "sub-12",
+  "model_name": "m4-phone",
+  "timing_seconds": {
+    "data_loading": 9.15556369999831,
+    "preparation": 4.699861500004772,
+    "numba_warmup_excluded": 2.8599999495781958e-05,
+    "optimized_total": 88.05221739999251,
+    "optimized_design": 21.903894000017317,
+    "optimized_gram": 2.605247900020913,
+    "optimized_cross_product": 41.584683900058735,
+    "optimized_boosting_loop": 21.62770630000159,
+    "evaluation": 40.260235000008834
+  },
+  "n_failed_runs": 256,
+  "r": {
+    "mean": 0.040697776678147675,
+    "median": 0.029243131457491044,
+    "max": 0.21085731809729935,
+    "p95": 0.11490785919283321
+  },
+  "proportion_explained": {
+    "mean": 0.0029582796314367933,
+    "max": 0.043995381906079656
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-12 m4-current-word (18:07:58) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.4 s)
+split 2/12 done (14.7 s)
+split 3/12 done (22.0 s)
+split 4/12 done (29.3 s)
+split 5/12 done (36.7 s)
+split 6/12 done (44.1 s)
+split 7/12 done (51.3 s)
+split 8/12 done (58.6 s)
+split 9/12 done (65.9 s)
+split 10/12 done (73.2 s)
+split 11/12 done (80.5 s)
+split 12/12 done (87.9 s)
+{
+  "participant": "sub-12",
+  "model_name": "m4-current-word",
+  "timing_seconds": {
+    "data_loading": 8.967267800006084,
+    "preparation": 4.640209899996989,
+    "numba_warmup_excluded": 3.599999763537198e-05,
+    "optimized_total": 87.861779999992,
+    "optimized_design": 21.915987299988046,
+    "optimized_gram": 2.596617500021239,
+    "optimized_cross_product": 41.33444639996742,
+    "optimized_boosting_loop": 21.69134920000215,
+    "evaluation": 40.06689119999646
+  },
+  "n_failed_runs": 238,
+  "r": {
+    "mean": 0.043196220890219426,
+    "median": 0.03141165800111395,
+    "max": 0.2208166591072298,
+    "p95": 0.12362328999339393
+  },
+  "proportion_explained": {
+    "mean": 0.003314632840429939,
+    "max": 0.04846315864498285
+  },
+  "peak_ram_gb": 18.266761779785156
+}
+=== sub-12 m4-next-word (18:10:20) ===
+Loaded 11 segments, 3801 sources; fitting 3801
+split 1/12 done (7.3 s)
+split 2/12 done (14.7 s)
+split 3/12 done (22.0 s)
+split 4/12 done (29.3 s)
+split 5/12 done (36.7 s)
+split 6/12 done (44.0 s)
+split 7/12 done (51.2 s)
+split 8/12 done (58.5 s)
+split 9/12 done (65.8 s)
+split 10/12 done (73.1 s)
+split 11/12 done (80.4 s)
+split 12/12 done (87.6 s)
+{
+  "participant": "sub-12",
+  "model_name": "m4-next-word",
+  "timing_seconds": {
+    "data_loading": 9.087652100002742,
+    "preparation": 4.715116399995168,
+    "numba_warmup_excluded": 2.750000567175448e-05,
+    "optimized_total": 87.64788420000696,
+    "optimized_design": 21.88124660003814,
+    "optimized_gram": 2.50583899996127,
+    "optimized_cross_product": 41.29117989995575,
+    "optimized_boosting_loop": 21.648491600091802,
+    "evaluation": 40.148093900003005
+  },
+  "n_failed_runs": 236,
+  "r": {
+    "mean": 0.03967499838203184,
+    "median": 0.028135591972411625,
+    "max": 0.2070633510793613,
+    "p95": 0.11276025394144791
+  },
+  "proportion_explained": {
+    "mean": 0.00283472313820384,
+    "max": 0.04213723336840458
+  },
+  "peak_ram_gb": 18.266761779785156
+}

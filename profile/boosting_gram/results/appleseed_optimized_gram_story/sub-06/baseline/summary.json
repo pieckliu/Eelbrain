@@ -1,0 +1,69 @@
+{
+  "dataset": "C:\\code\\0dataset\\ds007870",
+  "participant": "sub-06",
+  "model_name": "baseline",
+  "epoch": "story",
+  "model": "gammatone-8 + gammatone-on-8 + word + phoneme",
+  "n_time_points": 140756,
+  "n_segments": 11,
+  "n_predictor_channels": 18,
+  "n_lags": 25,
+  "n_coefficients": 450,
+  "n_sources_available": 3801,
+  "n_targets": 3801,
+  "n_solver_runs": 45612,
+  "chunk_size": 256,
+  "timing_seconds": {
+    "data_loading": 723.6762389999931,
+    "preparation": 4.65705040001194,
+    "numba_warmup_excluded": 2.7299989596940577e-05,
+    "optimized_total": 83.28890370001318,
+    "optimized_design": 19.147855100003653,
+    "optimized_gram": 2.3105469000001904,
+    "optimized_cross_product": 40.175245799924596,
+    "optimized_boosting_loop": 21.33583730009559,
+    "evaluation": 39.90633289999096
+  },
+  "mean_iterations": 28.195869508024206,
+  "iterations_range": [
+    1,
+    212
+  ],
+  "stopping_reasons": {
+    "all_predictors_stopped": 43219,
+    "mindelta_reached": 2393
+  },
+  "n_failed_runs": 766,
+  "r": {
+    "mean": 0.043733484562289225,
+    "median": 0.02876511496643852,
+    "max": 0.24843093780208908,
+    "p95": 0.13807730353039785
+  },
+  "r_rank": {
+    "mean": 0.04202711728712172,
+    "max": 0.23668177513713307
+  },
+  "proportion_explained": {
+    "mean": 0.003889519530352634,
+    "max": 0.06143943981650224
+  },
+  "peak_ram_gb_after_fit": 18.20415496826172,
+  "peak_ram_gb": 18.20415496826172,
+  "check_vs_cython": {
+    "n_targets": 4,
+    "original_solver_seconds": 18.79599230000167,
+    "original_seconds_per_target": 4.698998075000418,
+    "original_extrapolated_all_targets_hours": 4.961358800854608,
+    "max_abs_weight_difference": 0.0,
+    "identical_runs": "45/48",
+    "failed_agreement": true
+  },
+  "environment": {
+    "eelbrain": "0.1.dev6748+gfb77cf9c5",
+    "python": "3.15.2",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "logical_cores": 32
+  }
+}
